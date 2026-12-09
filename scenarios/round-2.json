@@ -1,0 +1,32 @@
+{
+  "summary": "Test 3 (What changed) + test 6a (delisted product removed): add one product, add a photo, change a description, remove one product.",
+  "add": [
+    {
+      "slug": "packmaster-s90-skid-steer",
+      "name": "Packmaster S90 Skid Steer Loader",
+      "model": "S90",
+      "tagline": "Heavy lifting, small footprint",
+      "type": "Skid Steer Loader",
+      "status": "In Stock",
+      "category": "Loaders",
+      "make": "Northfield Demo Equipment",
+      "description": "The S90 adds a vertical-lift path and high-flow hydraulics to the Packmaster line, for forestry mulchers, cold planers and loading high-sided trucks.",
+      "images": ["s90-front"],
+      "specs": {
+        "Rated operating capacity": "2,700 lb",
+        "Engine power": "90 hp",
+        "Lift path": "Vertical",
+        "Weight": "8,210 lb"
+      }
+    }
+  ],
+  "update": {
+    "trailblazer-cx55-compact-tractor": {
+      "images": ["cx55-front", "cx55-side"]
+    },
+    "groundworks-e35-mini-excavator": {
+      "description": "A 3.5-tonne zero-tail-swing excavator with a variable-width undercarriage and a new two-speed travel motor. Ideal for trenching, landscaping and utility work in tight spaces."
+    }
+  },
+  "remove": ["verdant-z60-zero-turn-mower"]
+}

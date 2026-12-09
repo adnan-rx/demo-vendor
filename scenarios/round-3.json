@@ -1,0 +1,10 @@
+{
+  "summary": "Test 4 (Kept edits): the vendor renames the CX40, a product whose name you edited in the console in test 2.",
+  "add": [],
+  "update": {
+    "trailblazer-cx40-compact-tractor": {
+      "name": "Trailblazer CX40 Compact Tractor (2027 Edition)"
+    }
+  },
+  "remove": []
+}

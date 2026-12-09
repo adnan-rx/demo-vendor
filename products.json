@@ -1,0 +1,146 @@
+[
+  {
+    "slug": "trailblazer-cx40-compact-tractor",
+    "name": "Trailblazer CX40 Compact Tractor",
+    "model": "CX40",
+    "tagline": "Big-tractor comfort in a compact frame",
+    "type": "Compact Tractor",
+    "status": "In Stock",
+    "category": "Tractors",
+    "make": "Northfield Demo Equipment",
+    "description": "The CX40 pairs a 40 hp diesel engine with a hydrostatic transmission and a spacious operator station. It handles loader work, mowing and snow removal across small farms and large properties.",
+    "images": ["cx40-front", "cx40-side"],
+    "specs": {
+      "Engine power": "40 hp",
+      "Transmission": "Hydrostatic, 3-range",
+      "Lift capacity": "1,850 lb",
+      "Weight": "3,420 lb"
+    }
+  },
+  {
+    "slug": "trailblazer-cx55-compact-tractor",
+    "name": "Trailblazer CX55 Compact Tractor",
+    "model": "CX55",
+    "tagline": "More power for bigger jobs",
+    "type": "Compact Tractor",
+    "status": "In Stock",
+    "category": "Tractors",
+    "make": "Northfield Demo Equipment",
+    "description": "The CX55 steps up to 55 hp with a cab option, rear PTO and a front-end loader rated for pallets. Built for hobby farms that have outgrown a sub-compact.",
+    "images": ["cx55-front"],
+    "specs": {
+      "Engine power": "55 hp",
+      "Transmission": "Power shuttle, 12F/12R",
+      "Lift capacity": "2,600 lb",
+      "Weight": "4,980 lb"
+    }
+  },
+  {
+    "slug": "groundworks-e35-mini-excavator",
+    "name": "Groundworks E35 Mini Excavator",
+    "model": "E35",
+    "tagline": "Digs deep, fits through a gate",
+    "type": "Mini Excavator",
+    "status": "In Stock",
+    "category": "Excavators",
+    "make": "Northfield Demo Equipment",
+    "description": "A 3.5-tonne zero-tail-swing excavator with a variable-width undercarriage. Ideal for trenching, landscaping and utility work in tight spaces.",
+    "images": ["e35-front", "e35-dig"],
+    "specs": {
+      "Operating weight": "7,780 lb",
+      "Max dig depth": "10 ft 6 in",
+      "Engine power": "24.4 hp",
+      "Tail swing": "Zero"
+    }
+  },
+  {
+    "slug": "groundworks-e60-midi-excavator",
+    "name": "Groundworks E60 Midi Excavator",
+    "model": "E60",
+    "tagline": "Production digging without the transport permit",
+    "type": "Midi Excavator",
+    "status": "On Order",
+    "category": "Excavators",
+    "make": "Northfield Demo Equipment",
+    "description": "The E60 brings 6-tonne breakout force with auxiliary hydraulics for hammers and augers, while staying light enough to tow behind a pickup.",
+    "images": ["e60-front"],
+    "specs": {
+      "Operating weight": "13,200 lb",
+      "Max dig depth": "13 ft 4 in",
+      "Engine power": "54.8 hp",
+      "Tail swing": "Reduced"
+    }
+  },
+  {
+    "slug": "packmaster-s70-skid-steer",
+    "name": "Packmaster S70 Skid Steer Loader",
+    "model": "S70",
+    "tagline": "The yard's most useful machine",
+    "type": "Skid Steer Loader",
+    "status": "In Stock",
+    "category": "Loaders",
+    "make": "Northfield Demo Equipment",
+    "description": "A radial-lift skid steer with a 1,900 lb rated operating capacity, universal quick-attach and a sealed, pressurised cab.",
+    "images": ["s70-front", "s70-bucket"],
+    "specs": {
+      "Rated operating capacity": "1,900 lb",
+      "Engine power": "68 hp",
+      "Lift path": "Radial",
+      "Weight": "6,050 lb"
+    }
+  },
+  {
+    "slug": "packmaster-t85-compact-track-loader",
+    "name": "Packmaster T85 Compact Track Loader",
+    "model": "T85",
+    "tagline": "Floats over soft ground",
+    "type": "Compact Track Loader",
+    "status": "Demo Unit",
+    "category": "Loaders",
+    "make": "Northfield Demo Equipment",
+    "description": "Rubber tracks and a vertical-lift path make the T85 the choice for grading, site prep and wet ground where wheels would bog down.",
+    "images": ["t85-front"],
+    "specs": {
+      "Rated operating capacity": "2,850 lb",
+      "Engine power": "92 hp",
+      "Lift path": "Vertical",
+      "Weight": "10,400 lb"
+    }
+  },
+  {
+    "slug": "verdant-z60-zero-turn-mower",
+    "name": "Verdant Z60 Zero-Turn Mower",
+    "model": "Z60",
+    "tagline": "Commercial cut quality, all day",
+    "type": "Zero-Turn Mower",
+    "status": "In Stock",
+    "category": "Mowers",
+    "make": "Northfield Demo Equipment",
+    "description": "A 60-inch fabricated deck, suspension seat and 26 hp engine for landscapers who mow every day of the season.",
+    "images": ["z60-front"],
+    "specs": {
+      "Deck width": "60 in",
+      "Engine power": "26 hp",
+      "Top speed": "11 mph",
+      "Fuel capacity": "11 gal"
+    }
+  },
+  {
+    "slug": "liftline-tl642-telehandler",
+    "name": "Liftline TL642 Telehandler",
+    "model": "TL642",
+    "tagline": "Reach, lift and place in one machine",
+    "type": "Telehandler",
+    "status": "Rental Only",
+    "category": "Telehandlers",
+    "make": "Northfield Demo Equipment",
+    "description": "A 6,000 lb, 42-foot telehandler with four-wheel steer and crab mode for placing materials on job sites and in barns.",
+    "images": ["tl642-front", "tl642-boom"],
+    "specs": {
+      "Max lift capacity": "6,000 lb",
+      "Max lift height": "42 ft",
+      "Engine power": "74 hp",
+      "Steering": "2WS / 4WS / Crab"
+    }
+  }
+]
