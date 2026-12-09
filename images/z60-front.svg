@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="hsl(289 45% 82%)"/>
+  <rect x="40" y="40" width="720" height="520" rx="24" fill="none" stroke="hsl(289 45% 40%)" stroke-width="6" stroke-dasharray="18 12"/>
+  <text x="400" y="290" font-family="Arial, sans-serif" font-size="44" font-weight="700" text-anchor="middle" fill="hsl(289 45% 25%)">Z60 · photo 1</text>
+  <text x="400" y="350" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" fill="hsl(289 45% 30%)">z60-front.svg · demo image</text>
+</svg>

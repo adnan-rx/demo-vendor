@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adnan-rx.github.io/demo-vendor/sitemap.xml
